@@ -42,7 +42,7 @@ def main():
     start = time.time() # see how long thd algorighm takes
     greedySudoku(grid2)
     end = time.time()
-    print(f"for filled grid: {end - start:.3f} seconds")
+    print(f"for filled grid: {end - start:.5f} seconds")
 
     grid.printgrid()
     grid2.printgrid()
