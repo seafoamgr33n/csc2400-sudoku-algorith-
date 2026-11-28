@@ -38,7 +38,7 @@ def main():
     end = time.time()   # ending time
     print(f"for unfilled grid: {end - start:.5f} seconds") # show how long it took
 
-    grid2 = sudoku('src/third_algorithm/sudoku.json')
+    grid2 = sudoku('src/sudoku.json')
     start = time.time() # see how long thd algorighm takes
     greedySudoku(grid2)
     end = time.time()

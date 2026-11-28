@@ -25,9 +25,9 @@ def init_board():
     b = 0
     id_counter = 0
 
-    with open("sudoku.json", "r") as file:  ###for loading in a puzzle
+    with open("src/sudoku.json", "r") as file:  ###for loading in a puzzle
         data = json.load(file)              ###
-        puzzle = data["puzzle_266"]             ###
+        puzzle = data["puzzle"]             ###
 
         #standard puzzle = puzzle
         #hard puzzle = puzzle_266

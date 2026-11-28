@@ -25,7 +25,7 @@ def get_puzzle():
     choice = input("Choose 1 or 2: ")
 
     if choice == "1":
-        with open("sudoku.json", "r") as file:
+        with open("src/sudoku.json", "r") as file:
             data = json.load(file)
 
         puzzle = data["puzzle"]
