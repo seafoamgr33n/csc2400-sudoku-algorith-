@@ -4,7 +4,11 @@ implement brute-force, genetic, and a greedy algorithms to create a sudoku puzzl
 
 ### Algorithm Assignment:
 Masha: Greedy
+
+to run the greedy algorithm: run greedy.py. only python is needed
+
 Katherine: Brute Force
+
 Philip: Genetic
 
 ### Implementation Plan
