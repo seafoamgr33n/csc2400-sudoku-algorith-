@@ -14,3 +14,6 @@ Philip: Genetic
 ### Implementation Plan
 - create separate branches for each algorithm
 - get the base sudoku class down first
+
+### Run Brute force
+- run practical_brute_force.py
